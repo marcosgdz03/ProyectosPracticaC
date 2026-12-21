@@ -1,1 +1,0 @@
-gcc -std=c17 -Wall -Wextra -Wpedantic -g main.c librerias/operacionesbasicas.c -o calculadora.exe
